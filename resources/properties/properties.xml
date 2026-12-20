@@ -1,0 +1,6 @@
+<properties>
+    <property id="DarkTheme" type="boolean">false</property>
+    <property id="RestMargin" type="number">5</property>
+    <property id="WeekStartDay" type="number">0</property>
+    <property id="DarkTextColor" type="number">0</property>
+</properties>

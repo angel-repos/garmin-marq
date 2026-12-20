@@ -1,0 +1,19 @@
+<strings>
+    <string id="AppName">Marquez</string>
+    <string id="DarkThemeTitle">Fondo oscuro</string>
+    <string id="RestMarginTitle">Margen de pulso en reposo (lpm)</string>
+    <string id="WeekStartDayTitle">Inicio de semana para KM SEM</string>
+    <string id="DaySun">Domingo</string>
+    <string id="DayMon">Lunes</string>
+    <string id="DayTue">Martes</string>
+    <string id="DayWed">Miercoles</string>
+    <string id="DayThu">Jueves</string>
+    <string id="DayFri">Viernes</string>
+    <string id="DaySat">Sabado</string>
+    <string id="DarkTextColorTitle">Color del texto (fondo oscuro)</string>
+    <string id="ColTerminal">Verde terminal</string>
+    <string id="ColLime">Verde lima</string>
+    <string id="ColNeon">Verde fosforito</string>
+    <string id="ColPure">Verde puro</string>
+    <string id="ColWhite">Blanco</string>
+</strings>

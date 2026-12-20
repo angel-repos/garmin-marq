@@ -1,0 +1,28 @@
+<settings>
+    <setting propertyKey="@Properties.DarkTheme" title="@Strings.DarkThemeTitle">
+        <settingConfig type="boolean"/>
+    </setting>
+    <setting propertyKey="@Properties.RestMargin" title="@Strings.RestMarginTitle">
+        <settingConfig type="numeric" min="0" max="30"/>
+    </setting>
+    <setting propertyKey="@Properties.WeekStartDay" title="@Strings.WeekStartDayTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.DaySun</listEntry>
+            <listEntry value="1">@Strings.DayMon</listEntry>
+            <listEntry value="2">@Strings.DayTue</listEntry>
+            <listEntry value="3">@Strings.DayWed</listEntry>
+            <listEntry value="4">@Strings.DayThu</listEntry>
+            <listEntry value="5">@Strings.DayFri</listEntry>
+            <listEntry value="6">@Strings.DaySat</listEntry>
+        </settingConfig>
+    </setting>
+    <setting propertyKey="@Properties.DarkTextColor" title="@Strings.DarkTextColorTitle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.ColTerminal</listEntry>
+            <listEntry value="1">@Strings.ColLime</listEntry>
+            <listEntry value="2">@Strings.ColNeon</listEntry>
+            <listEntry value="3">@Strings.ColPure</listEntry>
+            <listEntry value="4">@Strings.ColWhite</listEntry>
+        </settingConfig>
+    </setting>
+</settings>
