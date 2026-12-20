@@ -12,3 +12,5 @@ Paquete para la tienda: `monkeyc -e -r -o Marquez.iq -f monkey.jungle -y ../keys
 
 IMPORTANTE: `../keys/developer_key.der` es la clave de firma. Hay que usar siempre la misma
 en cada actualizacion en el Connect IQ Store. Haz copia de seguridad fuera de este equipo.
+
+Licencia: MIT (ver LICENSE).
